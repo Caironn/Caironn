@@ -261,78 +261,31 @@ input {
 }
 
 .hero-portrait {
-  min-height: 500px;
-  display: grid;
-  align-content: space-between;
-  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
   background: var(--acid);
   border: 1px solid var(--ink);
-  border-radius: 50% 50% 18px 18px;
+  border-radius: 10px;
   box-shadow: 14px 14px 0 var(--ink);
+  overflow: hidden;
 }
 
-.portrait-orbit {
-  position: relative;
-  width: 220px;
-  height: 220px;
-  margin: 28px auto 20px;
-  display: grid;
-  place-items: center;
-}
-
-.portrait-monogram {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  width: 132px;
-  height: 132px;
-  place-items: center;
-  background: var(--ink);
-  color: var(--acid);
-  border-radius: 50%;
-  font-size: 3.5rem;
-  line-height: 1;
-  font-weight: 900;
-  letter-spacing: -0.09em;
-  transform: rotate(-5deg);
-}
-
-.orbit {
-  position: absolute;
+.portrait-image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  display: block;
   border: 1px solid var(--ink);
-  border-radius: 50%;
-}
-
-.orbit-one {
-  inset: 0;
-  animation: orbit 14s linear infinite;
-}
-
-.orbit-two {
-  inset: 18px -14px;
-  transform: rotate(58deg);
-}
-
-.orbit-one::after {
-  content: "";
-  position: absolute;
-  width: 12px;
-  height: 12px;
-  top: 18px;
-  right: 24px;
-  background: var(--orange);
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-}
-
-@keyframes orbit {
-  to {
-    transform: rotate(360deg);
-  }
+  border-radius: 4px;
+  object-fit: cover;
+  object-position: center 44%;
 }
 
 .hero-facts {
   margin: 0;
+  margin-top: 16px;
+  padding: 12px 4px 2px;
   border-top: 1px solid var(--ink);
 }
 
@@ -870,10 +823,6 @@ input {
     font-size: clamp(3.8rem, 9vw, 6.5rem);
   }
 
-  .hero-portrait {
-    min-height: 450px;
-  }
-
   .role-card {
     grid-template-columns: 0.7fr 1.5fr;
   }
@@ -1009,10 +958,6 @@ input {
     margin-top: 28px;
   }
 
-  .hero-portrait {
-    min-height: 430px;
-  }
-
   .statement,
   .experience,
   .focus {
@@ -1030,7 +975,11 @@ input {
   }
 
   .role-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .role-card > * {
+    min-width: 0;
   }
 
   .role-meta,
@@ -1126,20 +1075,6 @@ input {
     width: 100%;
   }
 
-  .hero-portrait {
-    min-height: 390px;
-  }
-
-  .portrait-orbit {
-    width: 190px;
-    height: 190px;
-  }
-
-  .portrait-monogram {
-    width: 116px;
-    height: 116px;
-  }
-
   .lifecycle {
     padding: 20px;
   }
@@ -1207,13 +1142,21 @@ input {
   }
 
   .hero-portrait {
-    min-height: 80mm;
+    min-height: 0;
+    padding: 3mm;
+    border-radius: 3mm;
     box-shadow: none;
   }
 
-  .portrait-orbit {
-    width: 52mm;
-    height: 52mm;
+  .portrait-image {
+    height: 50mm;
+    aspect-ratio: auto;
+    border-radius: 1mm;
+  }
+
+  .hero-facts {
+    margin-top: 3mm;
+    padding: 2mm 0 1mm;
   }
 
   .statement,
