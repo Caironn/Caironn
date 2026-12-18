@@ -1,16 +1,21 @@
-## Hi there 👋
+# Axel Rönnberg
 
-<!--
-**Caironn/Caironn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Data Scientist | Applied AI, Machine Learning & Intelligent Automation**  
+Stockholm, Sweden · [LinkedIn](https://www.linkedin.com/in/axelronnberg/)
 
-Here are some ideas to get you started:
+I lead a team of six Data Scientists in financial-crime prevention, turning complex operational needs into reliable AI products. I combine team and technical leadership with hands-on work across the full lifecycle—from problem framing and data exploration to model development, backend services, production deployment, monitoring, and optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+- Applied machine learning and AI products for high-stakes workflows
+- Agentic AI and intelligent automation that augment expert teams
+- Production ML: evaluation, backend services, deployment, monitoring, and optimization
+- Technical strategy, team development, and collaboration across business and engineering
+
+## Current interests
+
+- Building agentic systems and automations that deliver measurable value
+- Practical evaluation and operational practices for AI-enabled products
+- Taking data science from prototype to reliable production systems
+
+I enjoy collaborating on applied AI, data science, and production machine learning.
