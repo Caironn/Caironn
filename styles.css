@@ -261,28 +261,31 @@ input {
 }
 
 .hero-portrait {
-  min-height: 500px;
-  display: grid;
-  align-content: space-between;
-  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
   background: var(--acid);
   border: 1px solid var(--ink);
-  border-radius: 50% 50% 18px 18px;
+  border-radius: 10px;
   box-shadow: 14px 14px 0 var(--ink);
+  overflow: hidden;
 }
 
 .portrait-image {
   width: 100%;
-  height: 270px;
+  aspect-ratio: 3 / 4;
   display: block;
   border: 1px solid var(--ink);
-  border-radius: 48% 48% 12px 12px / 36% 36% 12px 12px;
+  border-radius: 4px;
   object-fit: cover;
-  object-position: center 38%;
+  object-position: center 44%;
 }
 
 .hero-facts {
   margin: 0;
+  margin-top: 16px;
+  padding: 12px 4px 2px;
   border-top: 1px solid var(--ink);
 }
 
@@ -820,14 +823,6 @@ input {
     font-size: clamp(3.8rem, 9vw, 6.5rem);
   }
 
-  .hero-portrait {
-    min-height: 450px;
-  }
-
-  .portrait-image {
-    height: 230px;
-  }
-
   .role-card {
     grid-template-columns: 0.7fr 1.5fr;
   }
@@ -963,14 +958,6 @@ input {
     margin-top: 28px;
   }
 
-  .hero-portrait {
-    min-height: 430px;
-  }
-
-  .portrait-image {
-    height: 230px;
-  }
-
   .statement,
   .experience,
   .focus {
@@ -988,7 +975,11 @@ input {
   }
 
   .role-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .role-card > * {
+    min-width: 0;
   }
 
   .role-meta,
@@ -1084,14 +1075,6 @@ input {
     width: 100%;
   }
 
-  .hero-portrait {
-    min-height: 390px;
-  }
-
-  .portrait-image {
-    height: 200px;
-  }
-
   .lifecycle {
     padding: 20px;
   }
@@ -1159,12 +1142,21 @@ input {
   }
 
   .hero-portrait {
-    min-height: 80mm;
+    min-height: 0;
+    padding: 3mm;
+    border-radius: 3mm;
     box-shadow: none;
   }
 
   .portrait-image {
-    height: 44mm;
+    height: 50mm;
+    aspect-ratio: auto;
+    border-radius: 1mm;
+  }
+
+  .hero-facts {
+    margin-top: 3mm;
+    padding: 2mm 0 1mm;
   }
 
   .statement,
