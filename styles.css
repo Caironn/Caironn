@@ -271,64 +271,14 @@ input {
   box-shadow: 14px 14px 0 var(--ink);
 }
 
-.portrait-orbit {
-  position: relative;
-  width: 220px;
-  height: 220px;
-  margin: 28px auto 20px;
-  display: grid;
-  place-items: center;
-}
-
-.portrait-monogram {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  width: 132px;
-  height: 132px;
-  place-items: center;
-  background: var(--ink);
-  color: var(--acid);
-  border-radius: 50%;
-  font-size: 3.5rem;
-  line-height: 1;
-  font-weight: 900;
-  letter-spacing: -0.09em;
-  transform: rotate(-5deg);
-}
-
-.orbit {
-  position: absolute;
+.portrait-image {
+  width: 100%;
+  height: 270px;
+  display: block;
   border: 1px solid var(--ink);
-  border-radius: 50%;
-}
-
-.orbit-one {
-  inset: 0;
-  animation: orbit 14s linear infinite;
-}
-
-.orbit-two {
-  inset: 18px -14px;
-  transform: rotate(58deg);
-}
-
-.orbit-one::after {
-  content: "";
-  position: absolute;
-  width: 12px;
-  height: 12px;
-  top: 18px;
-  right: 24px;
-  background: var(--orange);
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-}
-
-@keyframes orbit {
-  to {
-    transform: rotate(360deg);
-  }
+  border-radius: 48% 48% 12px 12px / 36% 36% 12px 12px;
+  object-fit: cover;
+  object-position: center 38%;
 }
 
 .hero-facts {
@@ -874,6 +824,10 @@ input {
     min-height: 450px;
   }
 
+  .portrait-image {
+    height: 230px;
+  }
+
   .role-card {
     grid-template-columns: 0.7fr 1.5fr;
   }
@@ -1013,6 +967,10 @@ input {
     min-height: 430px;
   }
 
+  .portrait-image {
+    height: 230px;
+  }
+
   .statement,
   .experience,
   .focus {
@@ -1130,14 +1088,8 @@ input {
     min-height: 390px;
   }
 
-  .portrait-orbit {
-    width: 190px;
-    height: 190px;
-  }
-
-  .portrait-monogram {
-    width: 116px;
-    height: 116px;
+  .portrait-image {
+    height: 200px;
   }
 
   .lifecycle {
@@ -1211,9 +1163,8 @@ input {
     box-shadow: none;
   }
 
-  .portrait-orbit {
-    width: 52mm;
-    height: 52mm;
+  .portrait-image {
+    height: 44mm;
   }
 
   .statement,

@@ -46,3 +46,5 @@ Caseflow Agent is featured only with facts from its public README: a synthetic,
 human-reviewed investigation-assistant demo built with Python, Streamlit, and
 Gemini. It is described as non-decision-making and unable to modify records or
 contact anyone.
+
+The site portrait is stored in `assets/axel-ronnberg.jpg`.
