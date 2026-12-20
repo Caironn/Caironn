@@ -605,6 +605,10 @@ input {
   letter-spacing: 0.06em;
 }
 
+.project-live-link {
+  margin-bottom: 10px;
+}
+
 .project-card > p:not(.project-tags) {
   max-width: 680px;
   margin: 0 0 24px;
