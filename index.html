@@ -31,6 +31,7 @@
           <a href="#about">Profile</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
           <a href="#focus">Focus</a>
           <a href="#contact">Contact</a>
         </div>
@@ -190,69 +191,60 @@
       <section class="projects" id="projects" aria-labelledby="projects-title">
         <div class="shell">
           <div class="section-heading reveal">
-            <p class="section-label">03 / Selected work</p>
-            <h2 id="projects-title">Research with practical constraints.</h2>
+            <p class="section-label">03 / Featured project</p>
+            <h2 id="projects-title">AI built for human review.</h2>
           </div>
 
-          <div class="project-grid">
-            <article class="project-card reveal">
-              <div class="project-meta">
-                <p>RaySearch Laboratories · 2019–2020</p>
-                <p>MSc thesis · Publication</p>
+          <div class="project-grid" aria-label="Featured projects">
+            <article class="project-card project-card-demo featured-project-card reveal">
+              <div class="project-feature-copy">
+                <div class="project-meta">
+                  <p>Featured project</p>
+                  <p>Python · Streamlit · Gemini</p>
+                </div>
+                <h3>Caseflow Agent</h3>
+                <p>
+                  A human-reviewed investigation assistant that uses synthetic
+                  scenarios and read-only tools to draft evidence-linked reviews
+                  and follow-up questions.
+                </p>
               </div>
-              <h3>Consistency-based semi-supervised deep learning</h3>
-              <p>
-                Real research conducted with RaySearch Laboratories on
-                consistency-based semi-supervised deep learning for 3D CT organ
-                segmentation. The work was subsequently used in the company’s
-                product.
-              </p>
-              <p class="project-tags">Deep learning · Medical imaging · 3D segmentation</p>
-              <a
-                class="project-link"
-                href="https://kth.diva-portal.org/smash/resultList.jsf?query=Consistency-based+semi-supervised+deep+learning+3D+CT+organ+segmentation&searchType=SIMPLE"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Find thesis material in DiVA <span aria-hidden="true">↗</span>
-              </a>
-            </article>
-
-            <article class="project-card project-card-demo reveal">
-              <div class="project-meta">
-                <p>Portfolio demo</p>
-                <p>Python · Streamlit · Gemini</p>
+              <div class="project-feature-actions">
+                <p class="demo-note">
+                  Demo only: not a decision system. It does not modify records or
+                  contact anyone.
+                </p>
+                <a
+                  class="button button-light project-live-link"
+                  href="https://caseflow-agent.streamlit.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open live demo <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  class="project-link"
+                  href="https://github.com/Caironn/caseflow-agent"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View repository <span aria-hidden="true">↗</span>
+                </a>
               </div>
-              <h3>Caseflow Agent</h3>
-              <p>
-                A human-reviewed investigation assistant that uses synthetic
-                scenarios and read-only tools to draft evidence-linked reviews
-                and follow-up questions.
-              </p>
-              <p class="demo-note">
-                Demo only: not a decision system. It does not modify records or
-                contact anyone.
-              </p>
-              <a
-                class="button button-light project-live-link"
-                href="https://caseflow-agent.streamlit.app/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Open live demo <span aria-hidden="true">↗</span>
-              </a>
-              <a
-                class="project-link"
-                href="https://github.com/Caironn/caseflow-agent"
-                target="_blank"
-                rel="noreferrer"
-              >
-                View repository <span aria-hidden="true">↗</span>
-              </a>
             </article>
+          </div>
+        </div>
+      </section>
 
+      <section class="education" id="education" aria-labelledby="education-title">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <p class="section-label">04 / Education</p>
+            <h2 id="education-title">Education &amp; research.</h2>
+          </div>
+
+          <div class="education-grid">
             <article class="education-card reveal">
-              <p class="section-label">Education</p>
               <div>
                 <p class="education-level">MSc</p>
                 <h3>Machine Learning</h3>
@@ -268,6 +260,26 @@
                 <h3>Hong Kong University of Science and Technology</h3>
               </div>
             </article>
+
+            <article class="thesis-card reveal">
+              <div class="thesis-meta">
+                <p class="education-level">MSc thesis · RaySearch Laboratories · 2019–2020</p>
+                <p class="education-level">Publication</p>
+              </div>
+              <h3>Consistency-based semi-supervised deep learning</h3>
+              <p>
+                Company research in 3D CT organ segmentation that was
+                subsequently used in RaySearch’s product.
+              </p>
+              <a
+                class="project-link"
+                href="https://kth.diva-portal.org/smash/resultList.jsf?query=Consistency-based+semi-supervised+deep+learning+3D+CT+organ+segmentation&searchType=SIMPLE"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Thesis materials in DiVA <span aria-hidden="true">↗</span>
+              </a>
+            </article>
           </div>
 
           <div class="language-strip reveal" aria-label="Languages and skills">
@@ -280,7 +292,7 @@
       <section class="focus" id="focus" aria-labelledby="focus-title">
         <div class="shell">
           <div class="section-heading reveal">
-            <p class="section-label">04 / Focus</p>
+            <p class="section-label">05 / Focus</p>
             <h2 id="focus-title">Where I create leverage.</h2>
           </div>
 
@@ -323,7 +335,7 @@
 
       <section class="contact shell" id="contact" aria-labelledby="contact-title">
         <div class="contact-copy reveal">
-          <p class="section-label">04 / Contact</p>
+          <p class="section-label">06 / Contact</p>
           <h2 id="contact-title">Let’s build something useful.</h2>
           <p>
             Interested in applied AI, data science leadership, and production
