@@ -1,5 +1,7 @@
 # Axel Rönnberg
 
+🌐 **[Open my interactive CV & portfolio](https://caironn.github.io/Caironn/)**
+
 **Lead Data Scientist | Applied AI, Machine Learning & Intelligent Automation**  
 Stockholm, Sweden · [LinkedIn](https://www.linkedin.com/in/axelronnberg/)
 
@@ -19,18 +21,3 @@ I lead a team of six Data Scientists in financial-crime prevention, turning comp
 - Taking data science from prototype to reliable production systems
 
 I enjoy collaborating on applied AI, data science, and production machine learning.
-
-## Run locally
-
-From the repository root, start Python's built-in static server:
-
-```powershell
-python -m http.server 8080
-```
-
-Open [http://localhost:8080](http://localhost:8080). Stop the server with
-`Ctrl+C` in the terminal.
-
-In VS Code, use the Live Server extension and choose **Open with Live Server**
-for `index.html` (or **Go Live**). Open the URL it shows, usually
-`http://127.0.0.1:5500`. Click the Live Server status-bar item to stop it.
