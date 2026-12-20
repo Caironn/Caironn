@@ -2,6 +2,8 @@
 
 🌐 **[Open my interactive CV & portfolio](https://caironn.github.io/Caironn/)**
 
+🚀 **Try the live demos:** [Caseflow Agent](https://caseflow-agent.streamlit.app/) · [Economic Intelligence AI](https://economic-intelligence-ai.streamlit.app/)
+
 **Lead Data Scientist | Applied AI, Machine Learning & Intelligent Automation**  
 Stockholm, Sweden · [LinkedIn](https://www.linkedin.com/in/axelronnberg/)
 
