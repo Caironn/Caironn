@@ -5,9 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Axel Rönnberg — Lead Data Scientist working across applied AI, machine learning, and intelligent automation."
+      content="Axel Rönnberg — Lead Data Scientist at Swedbank in Stockholm. Leading a team of 6 building applied AI, agentic automation, and production ML for financial-crime prevention."
     />
-    <title>Axel Rönnberg — Data Science & AI Leadership</title>
+    <meta name="theme-color" content="#f3f1e9" />
+    <title>Axel Rönnberg — Lead Data Scientist &amp; Applied AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -16,8 +23,10 @@
     <header class="site-header" id="top">
       <nav class="nav shell" aria-label="Primary navigation">
         <a class="wordmark" href="#top" aria-label="Axel Rönnberg, home">
-          AR<span aria-hidden="true">.</span>
+          <span class="wordmark-mark">AR<span aria-hidden="true">.</span></span>
+          <span class="wordmark-name">Axel Rönnberg</span>
         </a>
+
         <button
           class="nav-toggle"
           type="button"
@@ -27,6 +36,7 @@
           <span class="sr-only">Toggle navigation</span>
           <span aria-hidden="true"></span>
         </button>
+
         <div class="nav-links" id="nav-links">
           <a href="#about">Profile</a>
           <a href="#experience">Experience</a>
@@ -35,46 +45,138 @@
           <a href="#focus">Focus</a>
           <a href="#contact">Contact</a>
         </div>
-        <button class="print-button" type="button" data-print>
-          Save as PDF
-          <span aria-hidden="true">↗</span>
+
+        <button class="print-button" type="button" data-print aria-label="Export CV as PDF">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="print-label">Export CV</span>
         </button>
       </nav>
+      <div class="scroll-progress" aria-hidden="true"></div>
     </header>
 
     <main id="main-content">
+      <!-- Dedicated contact strip shown only when exporting CV to PDF -->
+      <section class="print-cv-header" aria-hidden="true">
+        <div class="print-cv-identity">
+          <p class="print-cv-role">Lead Data Scientist · Applied AI &amp; Machine Learning</p>
+          <h1>Axel Rönnberg</h1>
+          <p class="print-cv-summary">
+            Lead Data Scientist at Swedbank leading a team of 6 Data Scientists in
+            financial-crime prevention. Combining technical strategy, team development,
+            and hands-on delivery of reliable production AI products.
+          </p>
+        </div>
+        <div class="print-cv-contact">
+          <p><strong>Location:</strong> Stockholm, Sweden</p>
+          <p><strong>Email:</strong> axel@ronnberg.eu</p>
+          <p><strong>Phone:</strong> +46 739 234 769</p>
+          <p><strong>LinkedIn:</strong> linkedin.com/in/axelronnberg</p>
+          <p><strong>GitHub:</strong> github.com/Caironn</p>
+          <p><strong>Portfolio:</strong> caironn.github.io/Caironn</p>
+        </div>
+      </section>
+
       <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-ambient" aria-hidden="true"></div>
         <div class="hero-copy">
-          <p class="eyebrow reveal">Lead Data Scientist · Stockholm</p>
+          <div class="hero-badge-row reveal">
+            <p class="eyebrow">Axel Rönnberg</p>
+            <span class="availability-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Open to connect
+            </span>
+          </div>
+
           <h1 class="reveal" id="hero-title">
             Applied AI,<br />
-            <span>built for reality.</span>
+            <span class="headline-outline">built for</span>
+            <span class="headline-accent">reality.</span>
           </h1>
+
           <p class="hero-summary reveal">
-            Leading data science through team development, technical strategy,
-            and hands-on delivery of reliable AI products.
+            I’m <strong>Axel Rönnberg</strong>, Lead Data Scientist at
+            <strong>Swedbank</strong> in Stockholm. I lead a team of six and stay
+            hands-on—turning complex financial-crime challenges into reliable,
+            production AI products.
           </p>
+
           <div class="hero-actions reveal">
-            <a class="button button-primary" href="#experience">View profile</a>
+            <a class="button button-primary" href="#contact">
+              Get in touch
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14m0 0l-5-5m5 5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="button button-secondary" href="#projects">
+              Try live demos
+            </a>
+            <button class="button button-ghost" type="button" data-print>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              CV (PDF)
+            </button>
+          </div>
+
+          <div class="quick-connect reveal" aria-label="Quick contact links">
             <a
-              class="button button-secondary"
+              class="quick-chip"
               href="https://www.linkedin.com/in/axelronnberg/"
               target="_blank"
               rel="noreferrer"
             >
-              LinkedIn <span aria-hidden="true">↗</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" fill="currentColor" />
+                <circle cx="4" cy="4" r="2" fill="currentColor" />
+              </svg>
+              LinkedIn
             </a>
+            <a
+              class="quick-chip"
+              href="https://github.com/Caironn/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0112 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0012 2z" fill="currentColor" />
+              </svg>
+              GitHub
+            </a>
+            <button
+              class="quick-chip"
+              type="button"
+              data-copy="axel@ronnberg.eu"
+              data-copy-label="Email copied"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              axel@ronnberg.eu
+            </button>
           </div>
         </div>
 
-        <aside class="hero-portrait reveal" aria-label="Profile summary">
-          <img
-            class="portrait-image"
-            src="assets/axel-ronnberg.jpg"
-            alt="Portrait of Axel Rönnberg outdoors, wearing a light jacket."
-            fetchpriority="high"
-          />
+        <aside class="hero-portrait reveal" aria-label="Profile snapshot">
+          <div class="portrait-frame">
+            <img
+              class="portrait-image"
+              src="assets/axel-ronnberg.jpg"
+              alt="Portrait of Axel Rönnberg outdoors in Stockholm."
+              fetchpriority="high"
+            />
+            <div class="portrait-tag" aria-hidden="true">
+              <span>Stockholm · SE</span>
+              <span>Lead DS</span>
+            </div>
+          </div>
           <dl class="hero-facts">
+            <div>
+              <dt>Company</dt>
+              <dd>Swedbank</dd>
+            </div>
             <div>
               <dt>Team</dt>
               <dd>6 Data Scientists</dd>
@@ -84,22 +186,59 @@
               <dd>Financial-crime prevention</dd>
             </div>
             <div>
-              <dt>Base</dt>
-              <dd>Stockholm, Sweden</dd>
+              <dt>Education</dt>
+              <dd>MSc ML · KTH</dd>
             </div>
           </dl>
         </aside>
       </section>
 
+      <!-- Recruiter-focused proof strip -->
+      <section class="proof-strip" aria-label="Key career highlights">
+        <div class="shell proof-grid">
+          <div class="proof-item reveal">
+            <p class="proof-value">6</p>
+            <p class="proof-label">Data Scientists led at Swedbank</p>
+          </div>
+          <div class="proof-item reveal">
+            <p class="proof-value">2020</p>
+            <p class="proof-label">Shipping production ML in banking since</p>
+          </div>
+          <div class="proof-item reveal">
+            <p class="proof-value">4</p>
+            <p class="proof-label">Core domains: AML · CTF · Fraud · KYC</p>
+          </div>
+          <div class="proof-item reveal">
+            <p class="proof-value">1st</p>
+            <p class="proof-label">Published MSc thesis adopted in product</p>
+          </div>
+        </div>
+      </section>
+
       <section class="statement" id="about" aria-label="Professional profile">
         <div class="shell statement-grid">
-          <p class="section-label reveal">01 / Profile</p>
+          <p class="section-label reveal">01 / Why reach out</p>
           <div class="statement-copy reveal">
             <p>
-              I turn complex operational needs into
-              <strong>reliable AI products</strong>—combining team leadership
-              with hands-on work across the full machine-learning lifecycle.
+              I bridge <strong>leadership and hands-on engineering</strong>—turning
+              ambiguous, high-stakes operational problems into
+              <strong>reliable AI products</strong> that teams actually trust in
+              production.
             </p>
+            <div class="pillar-row">
+              <div class="pillar">
+                <span class="pillar-tag">Player-Coach</span>
+                <p>Technical strategy and team growth paired with real code and architecture reviews.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-tag">Regulated AI</span>
+                <p>Battle-tested across banking compliance, AML/CTF, anti-fraud, and KYC workflows.</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-tag">Ships Demos</span>
+                <p>Practical agentic AI &amp; data tools you can click through right now—not just slides.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -110,80 +249,107 @@
           <h2 id="experience-title">Leadership where product and practice meet.</h2>
         </div>
 
-        <article class="role-card reveal">
-          <div class="role-meta">
-            <p class="role-kicker">Leadership role</p>
-            <p class="role-place">Stockholm, Sweden</p>
-          </div>
-          <div class="role-content">
-            <h3>Lead Data Scientist</h3>
-            <p class="role-domain">Applied AI · Financial-crime prevention</p>
-            <p>
-              Lead Data Scientist at Swedbank since March 2025, guiding strategy
-              and hands-on AI delivery for economic crime prevention across AML/
-              CTF, anti-fraud, and KYC.
-            </p>
-          </div>
-          <dl class="role-stats">
-            <div>
-              <dt>Team size</dt>
-              <dd>6</dd>
+        <div class="timeline">
+          <article class="role-card reveal">
+            <div class="role-meta">
+              <p class="role-kicker is-current">Current · Leadership</p>
+              <p class="role-period">March 2025 – Present</p>
+              <p class="role-place">Swedbank · Stockholm</p>
             </div>
-            <div>
-              <dt>Since</dt>
-              <dd>2025</dd>
+            <div class="role-content">
+              <h3>Lead Data Scientist</h3>
+              <p class="role-domain">Applied AI · Financial-crime prevention</p>
+              <p>
+                Guiding technical strategy, team development, and hands-on AI
+                delivery for economic crime prevention across AML/CTF,
+                anti-fraud, and KYC—translating business risk into dependable,
+                production-grade ML systems.
+              </p>
+              <ul class="tag-list" aria-label="Role highlights">
+                <li>Team leadership</li>
+                <li>Technical strategy</li>
+                <li>Applied AI</li>
+                <li>AML / CTF / Fraud / KYC</li>
+              </ul>
             </div>
-          </dl>
-        </article>
+            <dl class="role-stats">
+              <div>
+                <dt>Team size</dt>
+                <dd>6</dd>
+              </div>
+              <div>
+                <dt>Since</dt>
+                <dd>2025</dd>
+              </div>
+            </dl>
+          </article>
 
-        <article class="role-card role-card-secondary reveal">
-          <div class="role-meta">
-            <p class="role-kicker">Previous role</p>
-            <p class="role-place">Swedbank</p>
-          </div>
-          <div class="role-content">
-            <h3>Data Scientist</h3>
-            <p class="role-domain">October 2020 – February 2025</p>
-            <p>
-              Developed applied machine-learning products and practical
-              agentic AI and automation capabilities across financial-crime
-              prevention workflows.
-            </p>
-          </div>
-          <dl class="role-stats">
-            <div>
-              <dt>Focus</dt>
-              <dd>AML · CTF · Fraud · KYC</dd>
+          <article class="role-card role-card-secondary reveal">
+            <div class="role-meta">
+              <p class="role-kicker">Previous role</p>
+              <p class="role-period">Oct 2020 – Feb 2025</p>
+              <p class="role-place">Swedbank · Stockholm</p>
             </div>
-            <div>
-              <dt>Delivery</dt>
-              <dd>Production ML</dd>
+            <div class="role-content">
+              <h3>Data Scientist</h3>
+              <p class="role-domain">Production ML · Agentic AI &amp; Automation</p>
+              <p>
+                Developed applied machine-learning products and practical
+                agentic AI and automation capabilities across financial-crime
+                prevention workflows—owning systems from framing through
+                deployment and monitoring.
+              </p>
+              <ul class="tag-list" aria-label="Role highlights">
+                <li>Production ML</li>
+                <li>Agentic systems</li>
+                <li>Backend services</li>
+                <li>Workflow automation</li>
+              </ul>
             </div>
-          </dl>
-        </article>
+            <dl class="role-stats">
+              <div>
+                <dt>Duration</dt>
+                <dd>4+ yrs</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>End-to-end</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
 
         <div class="earlier-career reveal" aria-label="Earlier experience">
           <article>
-            <p class="earlier-year">2018</p>
-            <h3>Ericsson · Data engineering internship</h3>
-            <p>Built a log-analysis pipeline for engineering operations.</p>
+            <div class="earlier-header">
+              <p class="earlier-year">2018</p>
+              <span class="earlier-type">Internship</span>
+            </div>
+            <h3>Ericsson · Data Engineering</h3>
+            <p>Built a log-analysis pipeline supporting engineering operations.</p>
           </article>
           <article>
-            <p class="earlier-year">2016</p>
-            <h3>Ericsson · R&amp;D internship</h3>
+            <div class="earlier-header">
+              <p class="earlier-year">2016</p>
+              <span class="earlier-type">Internship</span>
+            </div>
+            <h3>Ericsson · R&amp;D</h3>
             <p>Developed a Java graphical interface for cloud services.</p>
           </article>
         </div>
 
         <div class="lifecycle reveal" aria-label="Production machine learning lifecycle">
-          <p class="lifecycle-intro">From problem to production</p>
+          <div class="lifecycle-top">
+            <p class="lifecycle-intro">End-to-end ownership · From problem to production</p>
+            <p class="lifecycle-sub">Hands-on across every stage</p>
+          </div>
           <ol>
-            <li><span>01</span>Problem framing</li>
-            <li><span>02</span>Data exploration</li>
-            <li><span>03</span>Model development</li>
-            <li><span>04</span>Backend services</li>
-            <li><span>05</span>Deployment</li>
-            <li><span>06</span>Monitoring & optimization</li>
+            <li><span>01</span><strong>Problem framing</strong></li>
+            <li><span>02</span><strong>Data exploration</strong></li>
+            <li><span>03</span><strong>Model development</strong></li>
+            <li><span>04</span><strong>Backend services</strong></li>
+            <li><span>05</span><strong>Deployment</strong></li>
+            <li><span>06</span><strong>Monitoring &amp; opt.</strong></li>
           </ol>
         </div>
       </section>
@@ -192,14 +358,44 @@
         <div class="shell">
           <div class="section-heading reveal">
             <p class="section-label">03 / Featured projects</p>
-            <h2 id="projects-title">AI for review. Data for exploration.</h2>
+            <div>
+              <h2 id="projects-title">Don’t just read my CV—try my work.</h2>
+              <p class="section-sub">
+                Interactive public apps built to demonstrate practical agentic
+                AI, careful evaluation, and clean exploratory data design.
+              </p>
+            </div>
           </div>
 
           <div class="project-grid" aria-label="Featured projects">
-            <article class="project-card project-card-demo featured-project-card reveal">
-              <div class="project-feature-copy">
+            <article class="project-card project-card-agent reveal">
+              <div class="project-visual visual-agent" aria-hidden="true">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                    <small>caseflow-agent.app</small>
+                  </div>
+                  <div class="mock-body">
+                    <div class="mock-line w-60 accent"></div>
+                    <div class="mock-flow">
+                      <div class="mock-node">Scenario</div>
+                      <div class="mock-arrow">→</div>
+                      <div class="mock-node active">Read-only Tools</div>
+                      <div class="mock-arrow">→</div>
+                      <div class="mock-node">Review Draft</div>
+                    </div>
+                    <div class="mock-checks">
+                      <span>✓ Evidence-linked</span>
+                      <span>✓ Human-reviewed</span>
+                      <span>✓ Follow-up Qs</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-content">
                 <div class="project-meta">
-                  <p>Featured project</p>
+                  <span class="project-badge">Live Demo</span>
                   <p>Python · Streamlit · Gemini</p>
                 </div>
                 <h3>Caseflow Agent</h3>
@@ -208,34 +404,62 @@
                   scenarios and read-only tools to draft evidence-linked reviews
                   and follow-up questions.
                 </p>
-              </div>
-              <div class="project-feature-actions">
                 <p class="demo-note">
                   Demo only: not a decision system. It does not modify records or
                   contact anyone.
                 </p>
-                <a
-                  class="button button-light project-live-link"
-                  href="https://caseflow-agent.streamlit.app/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Open live demo <span aria-hidden="true">↗</span>
-                </a>
-                <a
-                  class="project-link"
-                  href="https://github.com/Caironn/caseflow-agent"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  View repository <span aria-hidden="true">↗</span>
-                </a>
+                <div class="project-actions">
+                  <a
+                    class="button button-acid"
+                    href="https://caseflow-agent.streamlit.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Open live demo <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="project-link"
+                    href="https://github.com/Caironn/caseflow-agent"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View repository <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+                <p class="print-url">Demo: https://caseflow-agent.streamlit.app/</p>
               </div>
             </article>
-            <article class="project-card project-card-demo featured-project-card reveal">
-              <div class="project-feature-copy">
+
+            <article class="project-card project-card-data reveal">
+              <div class="project-visual visual-data" aria-hidden="true">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                    <small>economic-intelligence-ai.app</small>
+                  </div>
+                  <div class="mock-body">
+                    <div class="mock-chart">
+                      <span style="height: 36%"></span>
+                      <span style="height: 58%"></span>
+                      <span style="height: 44%"></span>
+                      <span style="height: 76%" class="hi"></span>
+                      <span style="height: 62%"></span>
+                      <span style="height: 88%" class="hi"></span>
+                      <span style="height: 70%"></span>
+                      <span style="height: 94%" class="hi-orange"></span>
+                    </div>
+                    <div class="mock-checks">
+                      <span>GDP Growth</span>
+                      <span>Inflation</span>
+                      <span>Unemployment</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-content">
                 <div class="project-meta">
-                  <p>Featured project</p>
+                  <span class="project-badge">Live App</span>
                   <p>Python · Streamlit · Pandas · Plotly</p>
                 </div>
                 <h3>Economic Intelligence AI</h3>
@@ -245,28 +469,29 @@
                   comparisons, descriptive statistics, and downloadable
                   observations.
                 </p>
-              </div>
-              <div class="project-feature-actions">
                 <p class="demo-note">
                   Exploratory tool using official observations—not financial or
-                  policy advice. No forecasts or generated economic values.
+                  policy advice. No forecasts or generated values.
                 </p>
-                <a
-                  class="button button-light project-live-link"
-                  href="https://economic-intelligence-ai.streamlit.app/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Open live app <span aria-hidden="true">↗</span>
-                </a>
-                <a
-                  class="project-link"
-                  href="https://github.com/Caironn/economic-intelligence-ai"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  View repository <span aria-hidden="true">↗</span>
-                </a>
+                <div class="project-actions">
+                  <a
+                    class="button button-acid"
+                    href="https://economic-intelligence-ai.streamlit.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Open live app <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="project-link"
+                    href="https://github.com/Caironn/economic-intelligence-ai"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View repository <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+                <p class="print-url">Demo: https://economic-intelligence-ai.streamlit.app/</p>
               </div>
             </article>
           </div>
@@ -276,8 +501,8 @@
       <section class="education" id="education" aria-labelledby="education-title">
         <div class="shell">
           <div class="section-heading reveal">
-            <p class="section-label">04 / Education</p>
-            <h2 id="education-title">Education &amp; research.</h2>
+            <p class="section-label">04 / Education &amp; Research</p>
+            <h2 id="education-title">Strong foundations in theory and research.</h2>
           </div>
 
           <div class="education-grid">
@@ -292,21 +517,21 @@
                 <h3>Engineering Physics</h3>
                 <p>KTH Royal Institute of Technology</p>
               </div>
-              <div>
-                <p class="education-level">Exchange · 2016–2017</p>
-                <h3>Hong Kong University of Science and Technology</h3>
+              <div class="education-wide">
+                <p class="education-level">International Exchange · 2016–2017</p>
+                <h3>Hong Kong University of Science and Technology (HKUST)</h3>
               </div>
             </article>
 
             <article class="thesis-card reveal">
               <div class="thesis-meta">
-                <p class="education-level">MSc thesis · RaySearch Laboratories · 2019–2020</p>
-                <p class="education-level">Publication</p>
+                <p class="education-level">MSc Thesis · RaySearch Laboratories · 2019–2020</p>
+                <span class="thesis-pill">Used in product</span>
               </div>
               <h3>Consistency-based semi-supervised deep learning</h3>
               <p>
                 Company research in 3D CT organ segmentation that was
-                subsequently used in RaySearch’s product.
+                subsequently used in RaySearch’s clinical product.
               </p>
               <a
                 class="project-link"
@@ -320,8 +545,21 @@
           </div>
 
           <div class="language-strip reveal" aria-label="Languages and skills">
-            <p><strong>Languages</strong> Swedish <span>Native</span> · English <span>C2</span></p>
-            <p><strong>Selected strengths</strong> Applied ML · AI products · Agentic systems · Production delivery · Team leadership</p>
+            <div>
+              <strong>Languages</strong>
+              <p>Swedish <span>Native</span> · English <span>C2</span></p>
+            </div>
+            <div>
+              <strong>Core strengths</strong>
+              <ul class="strength-pills">
+                <li>Applied ML</li>
+                <li>AI Products</li>
+                <li>Agentic Systems</li>
+                <li>Production Delivery</li>
+                <li>Team Leadership</li>
+                <li>Python &amp; Backend</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -360,7 +598,7 @@
             </article>
             <article class="focus-card reveal" tabindex="0">
               <div class="focus-number" aria-hidden="true">04</div>
-              <h3>People & strategy</h3>
+              <h3>People &amp; strategy</h3>
               <p>
                 Developing technical teams, aligning execution with strategy,
                 and collaborating across business and engineering.
@@ -370,35 +608,125 @@
         </div>
       </section>
 
-      <section class="contact shell" id="contact" aria-labelledby="contact-title">
-        <div class="contact-copy reveal">
-          <p class="section-label">06 / Contact</p>
-          <h2 id="contact-title">Let’s build something useful.</h2>
-          <p>
-            Interested in applied AI, data science leadership, and production
-            machine learning.
-          </p>
-        </div>
-        <div class="contact-actions reveal">
-          <a class="contact-link" href="mailto:axel@ronnberg.eu">axel@ronnberg.eu</a>
-          <a class="contact-link" href="mailto:axel.ronnberg@hotmail.com">axel.ronnberg@hotmail.com</a>
-          <a class="contact-link" href="tel:+46739234769">+46 739 234 769</a>
-          <a
-            class="button button-light"
-            href="https://www.linkedin.com/in/axelronnberg/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Connect on LinkedIn <span aria-hidden="true">↗</span>
-          </a>
-          <a
-            class="button button-light"
-            href="https://github.com/Caironn/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Browse GitHub projects <span aria-hidden="true">↗</span>
-          </a>
+      <section class="contact-section shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact">
+          <div class="contact-copy reveal">
+            <p class="section-label">06 / Let’s connect</p>
+            <h2 id="contact-title">Let’s build something useful.</h2>
+            <p class="contact-lead">
+              Interested in Data Science leadership roles, applied AI products,
+              or talking shop on production ML? Reach out directly—I respond
+              quickly.
+            </p>
+
+            <div class="topic-row" aria-label="Quick email starters">
+              <span class="topic-label">Start a conversation:</span>
+              <a
+                class="topic-chip"
+                href="mailto:axel@ronnberg.eu?subject=Leadership%20%2F%20Role%20Opportunity"
+              >
+                Role / Leadership
+              </a>
+              <a
+                class="topic-chip"
+                href="mailto:axel@ronnberg.eu?subject=Applied%20AI%20Collaboration"
+              >
+                AI Collaboration
+              </a>
+              <a
+                class="topic-chip"
+                href="mailto:axel@ronnberg.eu?subject=Coffee%20chat%20in%20Stockholm"
+              >
+                Quick Intro
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-panel reveal">
+            <div class="contact-card">
+              <span class="contact-card-label">Primary email</span>
+              <div class="contact-card-row">
+                <a href="mailto:axel@ronnberg.eu">axel@ronnberg.eu</a>
+                <button
+                  class="copy-btn"
+                  type="button"
+                  data-copy="axel@ronnberg.eu"
+                  data-copy-label="Primary email copied"
+                  aria-label="Copy axel@ronnberg.eu"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card-label">Phone / WhatsApp</span>
+              <div class="contact-card-row">
+                <a href="tel:+46739234769">+46 739 234 769</a>
+                <button
+                  class="copy-btn"
+                  type="button"
+                  data-copy="+46739234769"
+                  data-copy-label="Phone number copied"
+                  aria-label="Copy +46 739 234 769"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card-label">Alternative email</span>
+              <div class="contact-card-row">
+                <a href="mailto:axel.ronnberg@hotmail.com">axel.ronnberg@hotmail.com</a>
+                <button
+                  class="copy-btn"
+                  type="button"
+                  data-copy="axel.ronnberg@hotmail.com"
+                  data-copy-label="Alternative email copied"
+                  aria-label="Copy axel.ronnberg@hotmail.com"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-btn-grid">
+              <a
+                class="button button-light"
+                href="https://www.linkedin.com/in/axelronnberg/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="button button-dark-outline"
+                href="https://github.com/Caironn/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="contact-utilities">
+              <button class="utility-link" type="button" data-vcard>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M19 8v6m3-3h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                Save contact (.vcf)
+              </button>
+              <button class="utility-link" type="button" data-print>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Export CV as PDF
+              </button>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -408,6 +736,8 @@
       <p>Stockholm, Sweden</p>
       <p>© <span data-year></span></p>
     </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="script.js"></script>
   </body>
